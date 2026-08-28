@@ -1,0 +1,6 @@
+hello_world
+hello_world.exe
+*.o
+*.obj
+*.out
+.vscode/
